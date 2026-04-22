@@ -35,6 +35,8 @@ public class Exercicio01 {
 	default:
 		System.out.println("Dia invalido");
 	}  
+	
+	ler.close();
 
 	}
 }
